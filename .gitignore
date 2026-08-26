@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+reports/
+*.db-journal
+*.sqlite-journal
+.DS_Store
